@@ -1,0 +1,29 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# IDE files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# Generated database files
+*.sqlite3
