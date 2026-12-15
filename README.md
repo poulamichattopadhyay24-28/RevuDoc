@@ -52,9 +52,7 @@ Currently under development.
 
 To build a practical RAG-based application while learning document processing, embeddings, vector databases, API integration, backend development, and frontend development.
 
-## Author
 
-Developed as a personal AI and Python portfolio project.
 =======
 # RevuDoc
 AI-Powered RAG-Based Technical Documentation Assistant
