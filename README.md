@@ -1,3 +1,4 @@
+
 # RevuDoc – AI-Powered Technical Documentation Assistant
 
 RevuDoc is an AI-powered technical documentation assistant that helps developers understand technical documentation through natural language questions.
@@ -54,3 +55,7 @@ To build a practical RAG-based application while learning document processing, e
 ## Author
 
 Developed as a personal AI and Python portfolio project.
+=======
+# RevuDoc
+AI-Powered RAG-Based Technical Documentation Assistant
+
